@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Spotify Player</title>
+
+<style>
+body {
+    margin: 0;
+    background: #0f0f0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial;
+}
+
+#box {
+    width: 320px;
+    height: 380px;
+    background: #1db954;
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="box" onclick="loadSpotify()">
+    Click to play Spotify track
+</div>
+
+<script>
+function loadSpotify() {
+    document.getElementById("box").innerHTML = `
+        <iframe style="border-radius:12px"
+        src="https://open.spotify.com/embed/track/5dH46v9t7cv72dEze9kr32"
+        width="300" height="380"
+        frameborder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
+    `;
+}
+</script>
+
+</body>
+</html>
